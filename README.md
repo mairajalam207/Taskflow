@@ -1,5 +1,7 @@
 # TaskFlow
 
+[Open TaskFlow](https://mairaj-taskflow-web.vercel.app) ? [Task API](https://mairaj-taskflow-api.vercel.app/api/tasks) ? [Service health](https://mairaj-taskflow-api.vercel.app/api/health)
+
 A student workspace for planning coursework, tracking deadlines and reviewing completed work. A single set of tasks powers the dashboard, list, calendar and board.
 
 ![React](https://img.shields.io/badge/React-18-087ea4) ![Vite](https://img.shields.io/badge/Vite-6-646cff) ![Express](https://img.shields.io/badge/Express-4-222222) ![Supabase](https://img.shields.io/badge/Supabase-PostgreSQL-087956)
