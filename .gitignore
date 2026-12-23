@@ -8,3 +8,8 @@ __pycache__/
 
 .vercel/
 *.log
+
+supabase/.temp/
+*.zip
+.qa/
+*.local
