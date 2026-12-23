@@ -102,6 +102,7 @@ export default function App() {
       )}
       <div className="layout">
         <TaskForm
+          key={editing?.id || "new"}
           editing={editing}
           onCancel={() => setEditing(null)}
           onSave={save}
@@ -133,7 +134,7 @@ export default function App() {
               tasks={visible}
               onEdit={(task) => {
                 setEditing(task);
-                window.scrollTo({ top: 0, behavior: "smooth" });
+                window.scrollTo({ top: 0, behavior: "instant" });
               }}
               onDelete={remove}
               onToggle={toggle}

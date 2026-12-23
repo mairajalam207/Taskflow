@@ -7,7 +7,7 @@ const empty = {
   status: "Pending",
 };
 export default function TaskForm({ editing, onSave, onCancel, busy }) {
-  const [form, setForm] = useState(empty);
+  const [form, setForm] = useState(editing || empty);
   const [error, setError] = useState("");
   useEffect(() => {
     setForm(
