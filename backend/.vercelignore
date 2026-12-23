@@ -1,0 +1,6 @@
+.env*
+node_modules
+test.mjs
+live.mjs
+schema.sql
+*.log
