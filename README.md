@@ -89,11 +89,11 @@ npm.cmd run dev
 Open [TaskFlow locally](http://localhost:5173) and check [API health](http://localhost:5000/api/health).
 
 | Location      | Variable                  | Configuration                                                                 |
-| ------------- | ------------- | ----------------------------------------------------------------------------- |
+| ------------- | ------------------------- | ----------------------------------------------------------------------------- |
 | backend/.env  | PORT                      | Local port, defaults to 5000                                                  |
-| backend/.env  | SUPABASE_URL               | Project origin without /rest/v1                                               |
+| backend/.env  | SUPABASE_URL              | Project origin without /rest/v1                                               |
 | backend/.env  | SUPABASE_SERVICE_ROLE_KEY | Server secret or service role key, backend only                               |
-| backend/.env  | FRONTEND_URL               | Allowed origins separated by commas, locally http://localhost:5173            |
+| backend/.env  | FRONTEND_URL              | Allowed origins separated by commas, locally http://localhost:5173            |
 | frontend/.env | VITE_API_URL               | Express origin without /api, defaults to http://localhost:5000 in development |
 
 ## REST API
@@ -102,9 +102,9 @@ Send JSON for both writes. PUT replaces all five editable fields. Unexpected ser
 
 | Method | Path           | Body        | Success                 | Client errors |
 | ------ | -------------- | ----------- | ----------------------- | ------------- |
-| GET    | /api/health    | None         | 200 database reachable  | —             |
-| GET    | /api/tasks     | None         | 200 array, newest first | —             |
-| GET    | /api/tasks/:id | None         | 200 task                | 404           |
+| GET    | /api/health    | None        | 200 database reachable  | —             |
+| GET    | /api/tasks     | None        | 200 array, newest first | —             |
+| GET    | /api/tasks/:id | None        | 200 task                | 404           |
 | POST   | /api/tasks     | Task fields | 201 task                | 400           |
 | PUT    | /api/tasks/:id | Task fields | 200 task                | 400, 404      |
 | DELETE | /api/tasks/:id | None        | 200 confirmation        | 404           |
